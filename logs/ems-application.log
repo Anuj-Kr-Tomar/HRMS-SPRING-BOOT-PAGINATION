@@ -1,0 +1,35 @@
+2026-07-04 18:40:12 [main] INFO  com.example.demo.HrmsApplication - Starting HrmsApplication using Java 24.0.2 with PID 13640 (C:\Users\LENOVO\OneDrive\EmployeeMgmntApp\Hrms-\target\classes started by LENOVO in C:\Users\LENOVO\OneDrive\EmployeeMgmntApp\Hrms-)
+2026-07-04 18:40:12 [main] DEBUG com.example.demo.HrmsApplication - Running with Spring Boot v3.3.0, Spring v6.1.8
+2026-07-04 18:40:12 [main] INFO  com.example.demo.HrmsApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-04 18:40:13 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-04 18:40:13 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 54 ms. Found 4 JPA repository interfaces.
+2026-07-04 18:40:14 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-04 18:40:14 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-04 18:40:14 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.24]
+2026-07-04 18:40:14 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-07-04 18:40:14 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2178 ms
+2026-07-04 18:40:14 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-07-04 18:40:14 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-07-04 18:40:14 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-07-04 18:40:15 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-04 18:40:15 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-04 18:40:15 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1e5aacd9
+2026-07-04 18:40:15 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-04 18:40:15 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-04 18:40:15 [main] WARN  org.hibernate.orm.deprecation - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2026-07-04 18:40:16 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-04 18:40:16 [main] DEBUG org.hibernate.SQL - alter table employees modify column status enum ('ACTIVE','ON_LEAVE','TERMINATED') not null
+2026-07-04 18:40:16 [main] DEBUG org.hibernate.SQL - alter table roles modify column rolename enum ('ROLE_ADMIN','ROLE_EMPLOYEE','ROLE_HR') not null
+2026-07-04 18:40:16 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-04 18:40:16 [main] DEBUG c.example.demo.config.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-07-04 18:40:17 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-07-04 18:40:17 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-04 18:40:17 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@106f0051, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4fe687b5, org.springframework.security.web.context.SecurityContextHolderFilter@74214ac3, org.springframework.security.web.header.HeaderWriterFilter@515b7335, org.springframework.web.filter.CorsFilter@7a02d760, org.springframework.security.web.authentication.logout.LogoutFilter@137a9d69, com.example.demo.config.JwtAuthFilter@6e21c6ed, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@b2db8bc, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@283595db, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@5a86112a, org.springframework.security.web.session.SessionManagementFilter@17adbecf, org.springframework.security.web.access.ExceptionTranslationFilter@706dee4, org.springframework.security.web.access.intercept.AuthorizationFilter@74b13aa]
+2026-07-04 18:40:17 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-07-04 18:40:17 [main] INFO  com.example.demo.HrmsApplication - Started HrmsApplication in 6.199 seconds (process running for 6.604)
+2026-07-04 18:40:17 [main] DEBUG org.hibernate.SQL - select r1_0.id,r1_0.rolename from roles r1_0 where r1_0.rolename=?
+2026-07-04 18:40:18 [main] DEBUG org.hibernate.SQL - select r1_0.id,r1_0.rolename from roles r1_0 where r1_0.rolename=?
+2026-07-04 18:40:18 [main] DEBUG org.hibernate.SQL - select r1_0.id,r1_0.rolename from roles r1_0 where r1_0.rolename=?
+2026-07-04 18:40:18 [main] DEBUG org.hibernate.SQL - select u1_0.id from users u1_0 where u1_0.email=? limit ?
+2026-07-04 18:40:18 [main] DEBUG org.hibernate.SQL - select u1_0.id from users u1_0 where u1_0.email=? limit ?
+2026-07-04 18:40:18 [main] DEBUG org.hibernate.SQL - select u1_0.id from users u1_0 where u1_0.email=? limit ?
